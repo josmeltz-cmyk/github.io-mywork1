@@ -8,6 +8,8 @@ body {
   margin: 0 auto;    /* Centers the container on the screen */
   padding: 0 20px;   /* Keeps text off the screen edges when resizing */
 }
+body{background:#829591;font-family:Arial,monospace;margin:0;padding:20px}
+main{max-width:1000px;margin:0 auto}
 
 h1 {
   color: #33212A;
