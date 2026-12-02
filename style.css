@@ -1,0 +1,83 @@
+body {
+  background-color: #829591;
+  font-family: Arial, monospace;
+}
+.container {
+  width: 100%;
+  max-width: 1200px; /* Prevents stretching on ultra-wide monitors */
+  margin: 0 auto;    /* Centers the container on the screen */
+  padding: 0 20px;   /* Keeps text off the screen edges when resizing */
+}
+
+h1 {
+  color: #33212A;
+  text-decoration:underline;
+  text-align:center;
+  font-size: 40px;
+}
+strong {
+  color: red;
+}
+.alertbox {
+  background-color: yellow;
+  color: red;
+  font-weight:bold;
+  border:2px solid red;
+}
+alertbox {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+  border: 2px solid orange;
+}
+.box {
+   height:40 px;
+   margin: 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+.col1 {
+  background-color: #86A37C;
+}
+
+.col2 {
+  background-color: #A6B697;
+}
+
+.col3 {
+  background-color: #919888;
+}
+
+.col4 {
+  background-color: #E1CAB2;
+}
+
+ .box-model {
+   background-color: #E1CAB2;
+  width: 35%;
+  border: 15px;
+  padding: 30px;
+  margin: 20px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+ .text {
+   color: white;
+ }
+ .text1 {
+   font-size:20px;
+ }
+ .text3 {
+   color: white;
+   font-size:
+ }
+ html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+ 
